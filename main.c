@@ -7,7 +7,7 @@ int main() {
   if (k<=50) {
     tong_tien = k * 1678;
   } else if (k<=100) {
-    tong_tien+ 50*1678+(k-50)*1734;
+    tong_tien= 50*1678+(k-50)*1734;
   } else if (k<=200){
     tong_tien =50*1678+50*1734+(k-100)*2014;
   } else if (k<=300) {
