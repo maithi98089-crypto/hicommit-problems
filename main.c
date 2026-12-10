@@ -8,7 +8,7 @@ int main() {
   if (bmi <18.5f) {
     printf("UNDERWEIGHT\n");
   } else if (bmi <25.0f) {
-    printf ("NORMA\n");
+    printf ("NORMAL\n");
   } else if (bmi<30.0f) {
     printf ("OVERWEIGHT\n");
   } else {
