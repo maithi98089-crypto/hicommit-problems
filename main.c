@@ -22,7 +22,7 @@ int main() {
     printf ("PASS\n");
   }
   else {
-    printf ("FALL\n");
+    printf ("FAIL\n");
   }
   return 0;
 }
