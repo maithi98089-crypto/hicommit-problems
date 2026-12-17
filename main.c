@@ -9,14 +9,14 @@ int main() {
     printf ("FAIL_ATTENDANCE\n");
   }
   else if ( min_score < 4.0 ) {
-    printf ("FAIL_SUBJECT\n);
+    printf ("FAIL_SUBJECT\n");
   }
   else if ( gpa >=8.0 && min_score >= 7.0) {
     printf ("EXCELLENT\n");
   
   }
   else if ( gpa >=6.5 && min_score >=5.0 ){
-    printf ("GOOD\n);
+    printf ("GOOD\n");
   }
   else if (gpa >=5.0 && min_score >=4.0) {
     printf ("PASS\n");
