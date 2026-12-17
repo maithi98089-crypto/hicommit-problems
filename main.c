@@ -3,9 +3,9 @@
 int main() {
   int d,m,y;
   scanf ("%d %d %d", &d, &m, &y);
-  int hop_le =1;
+  int hop_le = 1;
   if ( m<1 || m>12) {
-    hop_le=0;
+    hop_le= 0;
   }
   else {
       int so_ngay;
@@ -15,13 +15,13 @@ int main() {
     else if (m==2) {
       int nam_nhuan;
       if (( y % 400 == 0) ||(y % 4 == 0 && y % 100 != 0)) {
-        nam_nhuan=1;
+        nam_nhuan = 1;
       }
       else {
-        nam_nhuan=0;
+        nam_nhuan = 0;
       }
       if(nam_nhuan) {
-        so_ngay =29;
+        so_ngay = 29;
       }
       else {
         so_ngay =28;
@@ -39,6 +39,9 @@ int main() {
 }
   if (hop_le) {
     printf ("VALID\n");
+  }
+  else {
+    printf ("INVALID\n");
   }
   return 0;
 }
