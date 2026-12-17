@@ -32,7 +32,7 @@ int main() {
       so_ngay=31;
       
     }
-    if (d<1 || d> so_ngay) {
+    if (d<1 || d> so_ngay || y < 1 ) {
       hop_le=0;
       
     }
