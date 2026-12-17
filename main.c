@@ -6,7 +6,7 @@ int main() {
   if (dtb >=9.0 && dtb <=10.0) {
     printf ("A\n");
   }
-  esle if (dtb >=8.0 && dtb <9.0) {
+  else if (dtb >=8.0 && dtb <9.0) {
     printf ("B+\n");
   }
   else if (dtb>=7.0 && dtb <8.0  {
