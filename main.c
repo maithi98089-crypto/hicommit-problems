@@ -40,5 +40,8 @@ int main() {
   if (hop_le) {
     printf ("VALID\n");
   }
+  else {
+    printf ("INVALID\n");
+  }
   return 0;
 }
